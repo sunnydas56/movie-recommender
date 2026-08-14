@@ -82,3 +82,6 @@ def recommend(movie: str):
 
     except:
         return {"error": "Movie not found"}
+
+
+# <h1>hey my name is Sunny</h1>
